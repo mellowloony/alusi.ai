@@ -1,6 +1,13 @@
+import type { Metadata } from "next";
 import Cursor from "../components/Cursor";
 import HomeLanding from "../components/HomeLanding";
 import { preload } from "react-dom";
+
+export const metadata: Metadata = {
+  other: {
+    "business-profile-verification": "jx-fi6aXOdqfzAuyQWUCU7XgpsWLMdGlYt_q1bSVs48",
+  },
+};
 
 export default function Home() {
   preload("/alusi-hero-poster-960.avif", {
